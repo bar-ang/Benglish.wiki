@@ -48,8 +48,11 @@ Nouns that suffer from this issue are called "masculine" nouns (borrowed from Ol
 | Nom/Acc | -        | -s     |
 | Gen     | -(e)se   | -(e)a  |
 | Dat     | -(e)me   | -ome   |
-!The initial 'e' is added only if the original form of the word does not already end in 'e'.
-!In the dative plural form, the 'e' drops.
+
+-The initial 'e' is added only if the original form of the word does not already end in 'e'.
+
+-In the dative plural form, the 'e' drops.
+
 ## Example Declensions of "Masculine" Nouns
 
 Declension of the words 'stone', 'train' and 'gold':
