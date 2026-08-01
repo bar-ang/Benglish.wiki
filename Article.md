@@ -7,6 +7,7 @@ The definite article ("the") also declines in New English. Its declension is ver
 | Acc  | then     | then   |
 | Gen  | thes     | thea   |
 | Dat  | them     | them   |
+
 I'm aware that the words "then" and "them" already exist in English; however, it is very easy to distinguish between them based on context.
 # Indefinite Article
 In most cases the indefinite article ("a"/"an") does not decline at all. However, there is an *optional* accusative article, **"en"**. This accusative article should be used only when one wishes the object of the sentence to precede the subject.
