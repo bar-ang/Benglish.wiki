@@ -4,7 +4,7 @@ In New English there are four grammatical cases for nouns: Nominative, Accusativ
 
 Most nouns have a singular and a plural, each of which can be declined into four forms — that's eight forms in total.
 
-The usage of each grammatical case in New English will be discussed in length later. For now, we can treat the cases as follows:
+The usage of each grammatical case in New English will be discussed at length later. For now, we can treat the cases as follows:
 
 | Case       | Meaning                               |
 | ---------- | ------------------------------------- |
@@ -13,7 +13,7 @@ The usage of each grammatical case in New English will be discussed in length la
 | Genitive   | Means "of X" or "from X"              |
 | Dative     | Means "for X" or "to X"               |
 
-In nouns, the Nominative and Accusative are both identical and are the same as their Modern English ancestors. These cases will be distinguishable by the article and adjective, which do decline in the accusative.
+In nouns, the Nominative and Accusative are identical to each other and to their Modern English ancestors. These cases are instead distinguished by the article and adjective, which do decline in the accusative.
 
 ## Declension Scheme
 
@@ -42,9 +42,9 @@ Declension of the words 'dog' and 'platform':
 
 | Modern English | New English |
 |---|---|
-| Grandma gives to a teenager a lolipop | Granmda gives a teenagerem a lolipop |
-| Grandma gives to a friend of a teenager a lolipop | Granmda gives a friendem teenageres a lolipop |
+| Grandma gives a lollipop to a teenager | Grandma gives a teenagerem a lollipop |
+| Grandma gives a lollipop to a friend of a teenager | Grandma gives a friendem teenageres a lollipop |
 
 > The position of the dative case in the sentence is entirely flexible, e.g.:
-> - Granmda gives a lolipop friendem teenageres
-> - Granmda friendem teenageres gives a lolipop
+> - Grandma gives a lollipop friendem teenageres
+> - Grandma friendem teenageres gives a lollipop
