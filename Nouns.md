@@ -38,7 +38,7 @@ Declension of the words 'dog' and 'platform':
 | Gen pl     | doga  | platforma  | of the dogs / of the platforms |
 | Dat pl     | dogom | platformom | to the dogs / to the platforms |
 
-## Examples
+## Examples of Sentences
 
 | Modern English | New English |
 |---|---|
