@@ -6,12 +6,12 @@ Most nouns have a singular and a plural, each of which can be declined into four
 
 The usage of each grammatical case in New English will be discussed in length later. For now, we can treat the cases as follows:
 
-| Case | Meaning |
-|---|---|
+| Case       | Meaning                               |
+| ---------- | ------------------------------------- |
 | Nominative | Refers to the subject of the sentence |
-| Accusative | Refers to the object of the sentence |
-| Genitive | Means "of X" or "from X" |
-| Dative | Means "for X" or "to X" |
+| Accusative | Refers to the object of the sentence  |
+| Genitive   | Means "of X" or "from X"              |
+| Dative     | Means "for X" or "to X"               |
 
 In nouns, the Nominative and Accusative are both identical and are the same as their Modern English ancestors. These cases will be distinguishable by the article and adjective, which do decline in the accusative.
 
@@ -19,24 +19,24 @@ In nouns, the Nominative and Accusative are both identical and are the same as t
 
 Most nouns follow this scheme:
 
-| Case | Singular | Plural |
-|---|---|---|
-| Nom/Acc | - | -s |
-| Gen | -es | -a |
-| Dat | -em | -om |
+| Case    | Singular | Plural |
+| ------- | -------- | ------ |
+| Nom/Acc | -        | -s     |
+| Gen     | -es      | -a     |
+| Dat     | -em      | -om    |
 
 ## Example Declensions
 
 Declension of the words 'dog' and 'platform':
 
-| Case | Dog | Platform | Meaning |
-|---|---|---|---|
-| Nom/Acc sg | dog | platform | — |
-| Gen sg | doges | platformes | of the dog / of the platform |
-| Dat sg | dogem | platformem | to the dog / to the platform |
-| Nom/Acc pl | dogs | platforms | — |
-| Gen pl | doga | platforma | of the dogs / of the platforms |
-| Dat pl | dogom | platformom | to the dogs / to the platforms |
+| Case       | Dog   | Platform   | Meaning                        |
+| ---------- | ----- | ---------- | ------------------------------ |
+| Nom/Acc sg | dog   | platform   | —                              |
+| Gen sg     | doges | platformes | of the dog / of the platform   |
+| Dat sg     | dogem | platformem | to the dog / to the platform   |
+| Nom/Acc pl | dogs  | platforms  | —                              |
+| Gen pl     | doga  | platforma  | of the dogs / of the platforms |
+| Dat pl     | dogom | platformom | to the dogs / to the platforms |
 
 ## Examples
 
